@@ -33,6 +33,7 @@ There is no size limit but under 40 MB is probably the best you should aim for t
 * Based on Titanium, which is based on [PCSXGC](https://github.com/emukidid/pcsxgc)
 * Defaults to the area scaler from [emGBA](https://github.com/extremscorner/emgba)
 * Only a handful of games will compress enough.
+* Fork https://github.com/SuperrSonic/WiiSX-Quantum
 
 # RSDK
 This one is a bit difficult to share. Basically, even with scripts I still need to provide some modified assets for it to truly shrink, so I opted for a patch file.
