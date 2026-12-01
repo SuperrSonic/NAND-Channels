@@ -22,6 +22,10 @@ There is no size limit but under 40 MB is probably the best you should aim for t
 * You can freeze the timer.
 * You can select the Special Attack you want.
 
+The blank WAD is available, replace the 02.app with the ROM, CRC32 = DF2F62DF
+If the ROM isn't correct, it may refuse to start or the hacks may break.
+
+
 # Final Fantasy IV Advance
 * Uses GPSP.
 * European ROM.
