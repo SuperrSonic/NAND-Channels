@@ -31,7 +31,8 @@ If the ROM isn't correct, it may refuse to start or the hacks may break.
 * European ROM.
 * Uses a single stream for BGM that plays in pseudo 3D scenes.
 * Includes the HQ mixer from the sound restoration hack.
-* I tried copying all Wii U VC flashing changes, untested.
+* I copied all Wii U VC flashing changes, mostly untested.
+* BPS patch, after patching it, you can zip it with the name rom.gba for the blank channel.
 
 # WiiSX Quantum
 * Based on Titanium, which is based on [PCSXGC](https://github.com/emukidid/pcsxgc)
@@ -49,6 +50,8 @@ This one is a bit difficult to share. Basically, even with scripts I still need 
 
 # Building
 You can take one of the ELF files here and hex edit it to change save icon, title, description, etc. Use the Sonic Robo Blast example to build a different game.
+
+Further instructions will be written later.
 
 # Known Issues
 Enabling suspend with PicoDrive seems to fail.
