@@ -44,6 +44,8 @@ If the ROM isn't correct, it may refuse to start or the hacks may break.
 
 While mGBA is based on [d1bc394](https://github.com/mgba-emu/mgba/tree/d1bc394ca329527c11192aa806955381d2e30cd0) from 2022, I specifically skipped [this commit](https://github.com/mgba-emu/mgba/commit/6f4398a3b9e531f3397187863db587608eb0c63a) to improve speed when not using the BIOS. And I added [this](https://github.com/mgba-emu/mgba/commit/739d8421296e5ed64bdb570d9cc2192d9fbe40f3) to fix the inconsistent sound. I also added [this](https://github.com/mgba-emu/mgba/commit/eaee4228bad46a23f2f6805437d239d2b41e5373) to fix the vertical line issue in Sonic Advance 3, this breaks Hamtaro Ham-Ham Heartbreak but can be fixed with a romhack.
 
+In terms of added settings, it's using the area scaler from [Enhanced mGBA](https://github.com/extremscorner/emgba), while mGBA for Wii already has a sharp bilinear option it still takes some speed away from games. I did struggle porting it so it has a small quirk, you can't mix it with the "interframe blend" option.
+
 # WiiSX Quantum
 
 * Based on Titanium, which is based on [PCSXGC](https://github.com/emukidid/pcsxgc)
