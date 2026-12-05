@@ -9,7 +9,7 @@ There is no size limit but under 40 MB is probably the best you should aim for t
 # Supported Homebrew
 
 * RetroArch
-* [mGBA d1bc394](https://github.com/mgba-emu/mgba/tree/d1bc394ca329527c11192aa806955381d2e30cd0)
+* mGBA
 * WiiSX
 * RSDK decomp
 
@@ -22,12 +22,12 @@ There is no size limit but under 40 MB is probably the best you should aim for t
 # Sailor Moon Arcade
 
 * A tiny FBAlpha build that adds hacks for this game.
+* Only supports "sailormnu.zip"
 * You can freeze the timer.
 * You can select the Special Attack you want.
 
 The blank WAD is available, replace the 02.app with the ROM, CRC32 = DF2F62DF
 If the ROM isn't correct, it may refuse to start or the hacks may break.
-
 
 # Final Fantasy IV Advance
 
@@ -47,6 +47,7 @@ While mGBA is based on [d1bc394](https://github.com/mgba-emu/mgba/tree/d1bc394ca
 * Based on Titanium, which is based on [PCSXGC](https://github.com/emukidid/pcsxgc)
 * Defaults to the area scaler from [emGBA](https://github.com/extremscorner/emgba)
 * Only a handful of games will compress enough.
+* Source code [here](https://github.com/SuperrSonic/WiiSX-Quantum)
 
 # RSDK
 
