@@ -84,7 +84,7 @@ The example folder contains "blanks," these files can be unpacked with a PC tool
 
 The WADs that start with AGB_ use mGBA, these support the uncompressed ROM, zipped or 7zipped. Try zipped for best results, take your ROM, zip it, and name the file "00000002.app", now you can rebuild it.
 
-WADs that start with other system names, like CGB, NGP, 32X, SCD, etc. are using RetroArch cores, these expect zipped files with the internal ROM file having the name: "rom.???" where the extension will mirror the system's name, so for Neo Geo Pocket it's "rom.ngp", for Gambatte GB Color games it's "rom.gbc", this was an oversight on my part, I used extensions supported by the core instead of sticking to the same extension for all cores. See the readme.txt in the examples folder for a list of used extensions for the blank files.
+WADs that start with other system names, like CGB, NGP, 32X, SCD, etc. are using RetroArch cores, these expect zipped files with the internal ROM file having the name: "rom.???" where the extension will mirror the system's name, so for Beetle Neo Geo Pocket it's "rom.ngp", for Gambatte GB Color games it's "rom.gbc", this was an oversight on my part, I used extensions supported by the core instead of sticking to the same extension for all cores. See the readme.txt in the examples folder for a list of used extensions for the blank files.
 
 For PlayStation blanks, it expects a CHD file (only ZLIB or LZMA works) just rename it to "00000002.app" and rebuild.
 
