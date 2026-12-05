@@ -6,7 +6,7 @@ The point of this project is to show off an unusual game from the Wii Menu witho
 
 There is no size limit but under 40 MB is probably the best you should aim for to keep things manageable.
 
-# Supported Homebrew
+# Supported Programs
 
 * RetroArch
 * mGBA
@@ -17,7 +17,9 @@ There is no size limit but under 40 MB is probably the best you should aim for t
 
 * A lot of these contain more straightforward settings.
 * 240p is handled automatically, just like VC titles work.
-* Some settings can be hex-edited: volume, states, suspend, etc.
+* Additional settings are configurable in the executable itself: volume, states, suspend, etc.
+
+These extra settings can be found by looking for the string "GAME SETTINGS" they exist across all ELF files in the "Examples" folder. They are intended to be set once, that's why they're so hidden away and it saves having to write an additional file to the NAND.
 
 # Sailor Moon Arcade
 
